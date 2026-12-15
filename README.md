@@ -1,6 +1,6 @@
 # Java Full Stack Development - Daily Practice
 
-Java syntax notes and runnable examples covering Core Java Fundamentals and Modern Java (8–21).
+Simple topic-wise notes and runnable examples covering Core Java, Modern Java (8–21), Git, and SQL/Databases.
 
 ## Core Java Fundamentals
 
@@ -49,28 +49,15 @@ Java syntax notes and runnable examples covering Core Java Fundamentals and Mode
 | 26 | SQL IN, BETWEEN & LIKE | [sql-in-between-like-queries.sql](./sql-in-between-like-queries.sql) |
 | 27 | SQL Practice: Food Delivery DB | [sql-practice.sql](./sql-practice.sql) |
 
-## Git & Version Control
-
-| # | Topic | File |
-|---|-------|------|
-| 19 | Git Fundamentals, Branching & Merging | [git-commands-and-workflow.md](./git-commands-and-workflow.md) |
-
-## Databases & SQL
-
-| # | Topic | File |
-|---|-------|------|
-| 20 | RDBMS Tables & Keys | [rdbms-tables-and-keys.sql](./rdbms-tables-and-keys.sql) |
-| 21 | Database Relationships (1:1, 1:N, M:N) | [database-relationships.sql](./database-relationships.sql) |
-| 22 | Normalization (1NF–3NF) | [normalization-1nf-to-3nf.sql](./normalization-1nf-to-3nf.sql) |
-| 23 | SQL CREATE & INSERT | [sql-create-and-insert.sql](./sql-create-and-insert.sql) |
-| 24 | SQL UPDATE & DELETE | [sql-update-and-delete.sql](./sql-update-and-delete.sql) |
-| 25 | SQL SELECT & WHERE Filters | [sql-select-where-filters.sql](./sql-select-where-filters.sql) |
-| 26 | SQL IN, BETWEEN & LIKE | [sql-in-between-like-queries.sql](./sql-in-between-like-queries.sql) |
-
 ## How to Run
 
-Run directly 
+**Java files (compile and run):**
 ```bash
 javac inheritance-polymorphism.java
 java InheritancePolymorphism
 ```
+
+*(Note: Java 9–21 files like `java-9-to-21-features.java`, `immutable-list-and-set.java`, `immutable-map-examples.java`, and `modern-string-methods.java` require JDK 11+ / 21+.)*
+
+**SQL files:**
+Run in MySQL Workbench, MySQL CLI, or any SQL client (for [sql-practice.sql](./sql-practice.sql), use MySQL).
