@@ -26,6 +26,46 @@ Java syntax notes and runnable examples covering Core Java Fundamentals and Mode
 | 13 | Optional & Date/Time | [optional-and-datetime.java](./optional-and-datetime.java) |
 | 14 | Concurrency Essentials | [concurrency-essentials.java](./concurrency-essentials.java) |
 | 15 | Java 9–21 Key Features | [java-9-to-21-features.java](./java-9-to-21-features.java) |
+| 16 | Immutable List & Set (`List.of`, `Set.of`) | [immutable-list-and-set.java](./immutable-list-and-set.java) |
+| 17 | Immutable Maps (`Map.of`, `ofEntries`) | [immutable-map-examples.java](./immutable-map-examples.java) |
+| 18 | Modern String Methods | [modern-string-methods.java](./modern-string-methods.java) |
+
+## Git & Version Control
+
+| # | Topic | File |
+|---|-------|------|
+| 19 | Git Fundamentals, Branching & Merging | [git-commands-and-workflow.md](./git-commands-and-workflow.md) |
+
+## Databases & SQL
+
+| # | Topic | File |
+|---|-------|------|
+| 20 | RDBMS Tables & Keys | [rdbms-tables-and-keys.sql](./rdbms-tables-and-keys.sql) |
+| 21 | Database Relationships (1:1, 1:N, M:N) | [database-relationships.sql](./database-relationships.sql) |
+| 22 | Normalization (1NF–3NF) | [normalization-1nf-to-3nf.sql](./normalization-1nf-to-3nf.sql) |
+| 23 | SQL CREATE & INSERT | [sql-create-and-insert.sql](./sql-create-and-insert.sql) |
+| 24 | SQL UPDATE & DELETE | [sql-update-and-delete.sql](./sql-update-and-delete.sql) |
+| 25 | SQL SELECT & WHERE Filters | [sql-select-where-filters.sql](./sql-select-where-filters.sql) |
+| 26 | SQL IN, BETWEEN & LIKE | [sql-in-between-like-queries.sql](./sql-in-between-like-queries.sql) |
+| 27 | SQL Practice: Food Delivery DB | [sql-practice.sql](./sql-practice.sql) |
+
+## Git & Version Control
+
+| # | Topic | File |
+|---|-------|------|
+| 19 | Git Fundamentals, Branching & Merging | [git-commands-and-workflow.md](./git-commands-and-workflow.md) |
+
+## Databases & SQL
+
+| # | Topic | File |
+|---|-------|------|
+| 20 | RDBMS Tables & Keys | [rdbms-tables-and-keys.sql](./rdbms-tables-and-keys.sql) |
+| 21 | Database Relationships (1:1, 1:N, M:N) | [database-relationships.sql](./database-relationships.sql) |
+| 22 | Normalization (1NF–3NF) | [normalization-1nf-to-3nf.sql](./normalization-1nf-to-3nf.sql) |
+| 23 | SQL CREATE & INSERT | [sql-create-and-insert.sql](./sql-create-and-insert.sql) |
+| 24 | SQL UPDATE & DELETE | [sql-update-and-delete.sql](./sql-update-and-delete.sql) |
+| 25 | SQL SELECT & WHERE Filters | [sql-select-where-filters.sql](./sql-select-where-filters.sql) |
+| 26 | SQL IN, BETWEEN & LIKE | [sql-in-between-like-queries.sql](./sql-in-between-like-queries.sql) |
 
 ## How to Run
 
